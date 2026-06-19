@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guilherme Santana Ribeiro | Engenheiro de Computação</title>
+  <meta name="description" content="Portfólio de Guilherme Santana Ribeiro, estudante de Engenharia da Computação na Faculdade Matias Machline, com experiência em Python, desenvolvimento web e soluções em nuvem." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">GSR.</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero"        id="nav-inicio">Início</a></li>
+      <li><a href="#sobre"       id="nav-sobre">Sobre</a></li>
+      <li><a href="#habilidades" id="nav-habilidades">Habilidades</a></li>
+      <li><a href="#projetos"    id="nav-projetos">Projetos</a></li>
+      <li><a href="#formacao"    id="nav-formacao">Formação</a></li>
+      <li><a href="#contato"     id="nav-contato">Contato</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge"><span class="dot"></span>Disponível para estágio</div>
+        <h1 class="hero-title">Guilherme<br><span>Santana Ribeiro</span></h1>
+        <p class="hero-subtitle">
+          Estudante de Engenharia da Computação apaixonado por desenvolvimento de software,
+          soluções em nuvem e projetos de impacto real — como o AquaVision, sistema que combate naufrágios na Amazônia.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projetos" class="btn-primary" id="btn-ver-projetos">🚀 Ver Projetos</a>
+          <a href="#contato" class="btn-secondary" id="btn-contato-hero">✉️ Entrar em contato</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-value">3°</div><div class="stat-label">Período</div></div>
+          <div class="stat"><div class="stat-value">2+</div><div class="stat-label">Projetos</div></div>
+          <div class="stat"><div class="stat-value">73%</div><div class="stat-label">Redução erros</div></div>
+          <div class="stat"><div class="stat-value">400%</div><div class="stat-label">Produtividade</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-ring"><div class="avatar-inner">👨‍💻</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Quem sou eu</div>
+      <h2 class="section-title">Sobre <span>mim</span></h2>
+      <p class="section-desc">Desenvolvedor em formação, movido pela curiosidade e pelo desejo de transformar ideias em soluções reais.</p>
+    </div>
+    <div class="sobre-grid reveal">
+      <div class="glass-card sobre-info">
+        <h3>Minha história</h3>
+        <p>Tenho 19 anos e sou estudante de <strong style="color:var(--blue-light)">Engenharia da Computação</strong> na Faculdade Matias Machline, em Manaus – AM, com previsão de formatura no 2° semestre de 2028.</p>
+        <br>
+        <p>Minha jornada começou com a criação de um site sobre Meio Ambiente e Sustentabilidade para a Semana da Engenharia. De lá pra cá, evoluí para sistemas mais complexos, como o <strong style="color:var(--cyan)">AquaVision</strong> — um sistema de visão computacional para detectar sobrecarga em embarcações e combater naufrágios na Amazônia.</p>
+        <br>
+        <p>Busco um estágio na área de Engenharia da Computação onde possa aplicar e expandir minhas habilidades, com interesse especial em <strong style="color:var(--blue-light)">desenvolvimento web, Python e soluções em nuvem</strong>.</p>
+      </div>
+      <div class="glass-card sobre-details">
+        <div class="detail-item"><div class="detail-icon">🎓</div><div class="detail-text"><span>Faculdade</span><strong>Faculdade Matias Machline</strong></div></div>
+        <div class="detail-item"><div class="detail-icon">💻</div><div class="detail-text"><span>Curso</span><strong>Engenharia da Computação</strong></div></div>
+        <div class="detail-item"><div class="detail-icon">📅</div><div class="detail-text"><span>Formatura prevista</span><strong>2° Semestre de 2028</strong></div></div>
+        <div class="detail-item"><div class="detail-icon">📍</div><div class="detail-text"><span>Localização</span><strong>Manaus – AM, Brasil</strong></div></div>
+        <div class="detail-item"><div class="detail-icon">🌐</div><div class="detail-text"><span>Idiomas</span><strong>Português (Nativo) · Inglês (Intermediário)</strong></div></div>
+        <div class="detail-item"><div class="detail-icon">🎯</div><div class="detail-text"><span>Foco atual</span><strong>Python · Full Stack · Cloud Computing</strong></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="habilidades">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Stack técnico</div>
+      <h2 class="section-title">Minhas <span>Habilidades</span></h2>
+      <p class="section-desc">Tecnologias e ferramentas que domino ou estou desenvolvendo ativamente.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="glass-card skill-category reveal">
+        <div class="skill-category-title">💡 Desenvolvimento</div>
+        <div class="skill-list">
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">🐍 Python</span><span class="skill-level level-inter">Intermediário</span></div><div class="skill-bar"><div class="skill-fill fill-inter" data-width="65"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">🌐 HTML &amp; CSS</span><span class="skill-level level-inter">Intermediário</span></div><div class="skill-bar"><div class="skill-fill fill-inter" data-width="68"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">⚡ JavaScript</span><span class="skill-level level-inter">Intermediário</span></div><div class="skill-bar"><div class="skill-fill fill-inter" data-width="58"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">📱 Kotlin</span><span class="skill-level level-basic">Básico</span></div><div class="skill-bar"><div class="skill-fill fill-basic" data-width="35"></div></div></div>
+        </div>
+      </div>
+      <div class="glass-card skill-category reveal">
+        <div class="skill-category-title">☁️ Cloud &amp; Banco de Dados</div>
+        <div class="skill-list">
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">🐘 PostgreSQL</span><span class="skill-level level-basic">Básico / Inter.</span></div><div class="skill-bar"><div class="skill-fill fill-basic" data-width="45"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">🔥 Firebase / Firestore</span><span class="skill-level level-basic">Básico</span></div><div class="skill-bar"><div class="skill-fill fill-basic" data-width="40"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">☁️ Google Cloud Platform</span><span class="skill-level level-basic">Básico</span></div><div class="skill-bar"><div class="skill-fill fill-basic" data-width="38"></div></div></div>
+        </div>
+      </div>
+      <div class="glass-card skill-category reveal">
+        <div class="skill-category-title">🛠️ Ferramentas &amp; Office</div>
+        <div class="skill-list">
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">🎨 Figma</span><span class="skill-level level-inter">Intermediário</span></div><div class="skill-bar"><div class="skill-fill fill-inter" data-width="60"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">📊 Excel</span><span class="skill-level level-inter">Intermediário</span></div><div class="skill-bar"><div class="skill-fill fill-inter" data-width="62"></div></div></div>
+          <div class="skill-item"><div class="skill-meta"><span class="skill-name">📝 Word</span><span class="skill-level level-inter">Intermediário</span></div><div class="skill-bar"><div class="skill-fill fill-inter" data-width="62"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Portfólio</div>
+      <h2 class="section-title">Meus <span>Projetos</span></h2>
+      <p class="section-desc">Projetos desenvolvidos na faculdade e em iniciativas de extensão com impacto real.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="glass-card project-card featured reveal">
+        <div class="project-body">
+          <div class="project-tag tag-featured">⭐ Destaque · Avaliação Final · Jun/2026</div>
+          <h3 class="project-name"><span>AquaVision</span></h3>
+          <p class="project-desc">Sistema de <strong>detecção automática de sobrecarga em embarcações</strong> por Visão Computacional, integrado com dashboard web em tempo real e banco de dados em nuvem. Desenvolvido para reduzir naufrágios na Amazônia, passou por 4 ciclos de evolução e foi apresentado como Avaliação Final da disciplina de Projeto de Extensão em <strong>09/06/2026</strong> na Faculdade Matias Machline.</p>
+          <ul class="project-activities">
+            <li>Desenvolvimento do backend de detecção de calado por Visão Computacional utilizando Python</li>
+            <li>Migração para Google Cloud Platform e Cloud Firestore, substituindo Raspberry Pi por arquitetura cloud escalável</li>
+            <li>Criação do dashboard web de monitoramento em tempo real com HTML, CSS e JavaScript</li>
+            <li>Otimização do pipeline de processamento: de 16,3 s para 6,13 s por imagem (50% mais rápido)</li>
+            <li>Redução drástica de custos: de ~R$800 para R$0,0182 por dia de operação</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Google Cloud</span>
+            <span class="tech-badge">Cloud Firestore</span>
+            <span class="tech-badge">HTML/CSS/JS</span>
+            <span class="tech-badge">Visão Computacional</span>
+          </div>
+          <div class="status-badges">
+            <span class="status-badge">Concluído</span>
+            <span class="status-badge">Validado</span>
+            <span class="status-badge">Protótipo Funcional</span>
+            <span class="status-badge">Testes Realizados</span>
+          </div>
+        </div>
+        <div class="kpis-grid">
+          <div class="kpi-card"><div class="kpi-value">73%</div><div class="kpi-label">↓ Erros</div></div>
+          <div class="kpi-card"><div class="kpi-value">400%</div><div class="kpi-label">↑ Produtividade</div></div>
+          <div class="kpi-card"><div class="kpi-value">50%</div><div class="kpi-label">↑ Velocidade</div></div>
+          <div class="kpi-card"><div class="kpi-value">R$0,02</div><div class="kpi-label">Custo/dia</div></div>
+        </div>
+      </div>
+      <div class="glass-card project-card reveal">
+        <div class="project-body">
+          <div class="project-tag tag-web">🌿 Projeto de Extensão · Web · 2024</div>
+          <h3 class="project-name" style="font-size:1.25rem; color:var(--text-primary);">Site — Meio Ambiente &amp; Sustentabilidade</h3>
+          <p class="project-desc">Site educativo sobre o descarte correto de lixo, criado em equipe como projeto de extensão da Faculdade Matias Machline. Apresentado na <strong>Semana da Engenharia</strong> ao final do 2° semestre de 2024.</p>
+          <ul class="project-activities">
+            <li>Criação e execução (em grupo) do design e identidade visual do site</li>
+            <li>Decisão coletiva das funcionalidades e arquitetura da informação</li>
+            <li>Programação completa da interface com HTML, CSS e JavaScript</li>
+            <li>Apresentação aprovada na Semana da Engenharia</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+          </div>
+          <div class="status-badges">
+            <span class="status-badge">Concluído</span>
+            <span class="status-badge">Apresentado</span>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formacao">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Educação</div>
+      <h2 class="section-title">Formação &amp; <span>Cursos</span></h2>
+      <p class="section-desc">Minha jornada acadêmica e os cursos que complementam minha formação.</p>
+    </div>
+    <div class="edu-courses-grid reveal">
+      <div class="glass-card timeline">
+        <div class="timeline-title">🎓 Formação Acadêmica</div>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-dot-col"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+            <div><div class="timeline-period">2024 – 2028 (previsto)</div><div class="timeline-name">Engenharia da Computação</div><div class="timeline-sub">Faculdade Matias Machline · Estudante do 3° Período</div></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot-col"><div class="timeline-dot" style="background:var(--cyan);box-shadow:0 0 0 2px var(--cyan)"></div><div class="timeline-line"></div></div>
+            <div><div class="timeline-period" style="color:var(--cyan)">Jun/2026 · Avaliação Final</div><div class="timeline-name">Projeto AquaVision</div><div class="timeline-sub">Detecção de sobrecarga em embarcações por Visão Computacional</div></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot-col"><div class="timeline-dot" style="background:var(--green);box-shadow:0 0 0 2px var(--green)"></div><div class="timeline-line"></div></div>
+            <div><div class="timeline-period" style="color:var(--green)">2° Semestre 2024 · Semana da Engenharia</div><div class="timeline-name">Site Meio Ambiente &amp; Sustentabilidade</div><div class="timeline-sub">Projeto de Extensão aprovado e apresentado</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card courses-list">
+        <div class="courses-list-title">📚 Cursos &amp; Certificações</div>
+        <div class="course-item"><div class="course-dot">🔢</div><div><div class="course-name">Lógica de Programação</div><div class="course-provider">HashtagTreinamentos</div></div><span class="course-status status-done">Concluído</span></div>
+        <div class="course-item"><div class="course-dot">🎨</div><div><div class="course-name">Figma</div><div class="course-provider">HashtagTreinamentos</div></div><span class="course-status status-done">Concluído</span></div>
+        <div class="course-item"><div class="course-dot">🐍</div><div><div class="course-name">Python</div><div class="course-provider">HashtagTreinamentos</div></div><span class="course-status status-ongoing">Em andamento</span></div>
+        <div class="course-item"><div class="course-dot">🌐</div><div><div class="course-name">Desenvolvimento Full Stack</div><div class="course-provider">HashtagTreinamentos</div></div><span class="course-status status-ongoing">Em andamento</span></div>
+        <div class="course-item"><div class="course-dot">🐘</div><div><div class="course-name">Banco de Dados PostgreSQL</div><div class="course-provider">HashtagTreinamentos</div></div><span class="course-status status-ongoing">Em andamento</span></div>
+        <div class="course-item"><div class="course-dot">📱</div><div><div class="course-name">Kotlin</div><div class="course-provider">Faculdade Matias Machline</div></div><span class="course-status status-ongoing">Em andamento</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Fale comigo</div>
+      <h2 class="section-title">Entre em <span>Contato</span></h2>
+      <p class="section-desc">Estou disponível para oportunidades de estágio. Vamos conversar?</p>
+    </div>
+    <div class="contact-wrapper reveal">
+      <div class="contact-grid">
+        <a href="tel:+556999264-2936" class="glass-card contact-card" id="contact-phone">
+          <div class="contact-icon">📱</div>
+          <div><div class="contact-label">Telefone</div><div class="contact-value">(69) 99264-2936</div></div>
+        </a>
+        <a href="mailto:grsantana2006@gmail.com" class="glass-card contact-card" id="contact-email">
+          <div class="contact-icon">✉️</div>
+          <div><div class="contact-label">E-mail</div><div class="contact-value">grsantana2006@gmail.com</div></div>
+        </a>
+        <div class="glass-card contact-full" id="contact-location">
+          <div class="contact-icon">📍</div>
+          <div><div class="contact-label">Localização</div><div class="contact-value">Rua Catupé, 242 – Bairro Coroado, Manaus – AM</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Feito com <span>♥</span> por <span>Guilherme Santana Ribeiro</span> · Manaus, AM · 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
