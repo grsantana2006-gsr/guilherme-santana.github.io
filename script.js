@@ -1,8 +1,8 @@
-﻿/* ============================================================
-   script.js â€” LÃ³gica do portfÃ³lio de Guilherme Santana Ribeiro
+/* ============================================================
+   script.js — Lógica do portfólio de Guilherme Santana Ribeiro
    ============================================================ */
 
-// â”€â”€ PARTÃCULAS DE FUNDO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── PARTÍCULAS DE FUNDO ──────────────────────────────────────
 const canvas = document.getElementById('bg-canvas');
 const ctx    = canvas.getContext('2d');
 let particles = [];
@@ -48,7 +48,7 @@ function drawParticles() {
     ctx.fillStyle = `rgba(${p.color},${p.alpha})`;
     ctx.fill();
 
-    // Desenhar linhas de conexÃ£o
+    // Desenhar linhas de conexão
     for (let j = i + 1; j < particles.length; j++) {
       const q    = particles[j];
       const dx   = p.x - q.x;
@@ -75,7 +75,7 @@ createParticles();
 drawParticles();
 
 
-// â”€â”€ SCROLL REVEAL + ANIMAÃ‡ÃƒO DAS BARRAS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── SCROLL REVEAL + ANIMAÇÃO DAS BARRAS ─────────────────────
 const reveals    = document.querySelectorAll('.reveal');
 const revealObs  = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -94,7 +94,7 @@ const revealObs  = new IntersectionObserver((entries) => {
 reveals.forEach(el => revealObs.observe(el));
 
 
-// â”€â”€ NAV ATIVO CONFORME SCROLL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── NAV ATIVO CONFORME SCROLL ────────────────────────────────
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
 
@@ -118,7 +118,7 @@ window.addEventListener('scroll', updateActiveNav);
 updateActiveNav(); // estado inicial
 
 
-// â”€â”€ MENU MOBILE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── MENU MOBILE ──────────────────────────────────────────────
 const navToggle = document.getElementById('nav-toggle');
 const navMenu   = document.getElementById('nav-links');
 
